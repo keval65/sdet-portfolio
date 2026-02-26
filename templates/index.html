@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDET Portfolio | 7+ Years Experience</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <!-- Icons (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="dark-theme">
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">SDET<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Frameworks</a></li>
+                <li><a href="#contact" class="btn-primary-small">Let's Talk</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <p class="hero-subtitle">Software Development Engineer in Test</p>
+                <h1 class="hero-title">Architecting <br> <span class="gradient-text">Quality & Automation</span> <br> at Scale.</h1>
+                <p class="hero-description">
+                    With over 7 years of deep technical experience, I design, build, and maintain robust test automation frameworks, ensuring continuous delivery and flawless user experiences for complex enterprise systems.
+                </p>
+                <div class="hero-cta">
+                    <a href="#experience" class="btn-primary">View Experience <i class="ph ph-arrow-right"></i></a>
+                    <a href="#contact" class="btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="glass-card code-snippet">
+                    <div class="card-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="file-name">test_runner.py</span>
+                    </div>
+                    <pre><code class="language-python">
+<span class="keyword">def</span> <span class="function">run_suite</span>():
+    logger.info(<span class="string">"Initializing test environment..."</span>)
+    framework = AutomationFramework(parallel=<span class="boolean">True</span>)
+    
+    results = framework.execute_all(
+        scope=[<span class="string">"UI"</span>, <span class="string">"API"</span>, <span class="string">"Performance"</span>]
+    )
+    
+    <span class="keyword">if</span> results.passed == <span class="boolean">True</span>:
+        trigger_deployment()
+    <span class="keyword">else</span>:
+        generate_report(results)
+                    </code></pre>
+                </div>
+                <!-- Decorative blurred orbs -->
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="section-container">
+                <h2 class="section-title">7+ Years of <span class="gradient-text">Impact</span></h2>
+                <div class="timeline">
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item appear-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">2021 - Present</span>
+                            <h3 class="timeline-role">Senior SDET</h3>
+                            <h4 class="timeline-company">Enterprise Tech Co.</h4>
+                            <p>Architected a scalable, parallelized Python/Pytest framework reducing test execution time by 60%. Integrated E2E API and UI coverage into the CI/CD pipeline (GitHub Actions), acting as a strict quality gate before production deployment.</p>
+                            <div class="tech-stack-tags">
+                                <span>Python</span>
+                                <span>Pytest</span>
+                                <span>Playwright</span>
+                                <span>Docker</span>
+                                <span>AWS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item appear-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">2018 - 2021</span>
+                            <h3 class="timeline-role">SDET II</h3>
+                            <h4 class="timeline-company">Fintech Solutions</h4>
+                            <p>Developed comprehensive API verification frameworks using Postman/Newman and Python. Created automated synthetic data generation tools to support extensive load testing via JMeter. Led a team of 3 QA engineers in adopting behavior-driven development (BDD).</p>
+                            <div class="tech-stack-tags">
+                                <span>Selenium</span>
+                                <span>Java</span>
+                                <span>REST Assured</span>
+                                <span>JMeter</span>
+                                <span>Jenkins</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item appear-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">2016 - 2018</span>
+                            <h3 class="timeline-role">QA Automation Engineer</h3>
+                            <h4 class="timeline-company">Startup Inc.</h4>
+                            <p>Transitioned manual testing processes to fully automated suites. Authored over 500+ automated UI tests reducing regression testing cycles from 3 days to 4 hours.</p>
+                            <div class="tech-stack-tags">
+                                <span>Cypress</span>
+                                <span>JavaScript</span>
+                                <span>SQL</span>
+                                <span>Git</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-container">
+                <h2 class="section-title">Technical <span class="gradient-text">Arsenal</span></h2>
+                
+                <div class="skills-grid">
+                    <div class="skill-category glass-panel appear-on-scroll">
+                        <div class="skill-icon"><i class="ph ph-code"></i></div>
+                        <h3>Languages</h3>
+                        <ul>
+                            <li>Python (Expert)</li>
+                            <li>Java (Advanced)</li>
+                            <li>JavaScript/TypeScript</li>
+                            <li>SQL</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category glass-panel appear-on-scroll" style="transition-delay: 0.1s;">
+                        <div class="skill-icon"><i class="ph ph-test-tube"></i></div>
+                        <h3>Frameworks</h3>
+                        <ul>
+                            <li>Pytest & unittest</li>
+                            <li>Playwright & Selenium</li>
+                            <li>Cypress</li>
+                            <li>Appium</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category glass-panel appear-on-scroll" style="transition-delay: 0.2s;">
+                        <div class="skill-icon"><i class="ph ph-cloud-arrow-up"></i></div>
+                        <h3>CI/CD & DevOps</h3>
+                        <ul>
+                            <li>Jenkins & GitHub Actions</li>
+                            <li>Docker & Kubernetes</li>
+                            <li>AWS (EC2, S3, Lambda)</li>
+                            <li>Terraform (Basics)</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category glass-panel appear-on-scroll" style="transition-delay: 0.3s;">
+                        <div class="skill-icon"><i class="ph ph-wrench"></i></div>
+                        <h3>Tools & Practices</h3>
+                        <ul>
+                            <li>Postman / Newman</li>
+                            <li>JMeter & K6</li>
+                            <li>Agile / Scrum</li>
+                            <li>BDD (Cucumber/Behave)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects/Frameworks Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <h2 class="section-title">Featured <span class="gradient-text">Architectures</span></h2>
+                <div class="projects-grid">
+                    
+                    <div class="project-card glass-panel appear-on-scroll">
+                        <div class="project-content">
+                            <h3 class="project-title">Unified E2E Testing Framework</h3>
+                            <p class="project-desc">A robust, scalable automation framework combining UI (Playwright) and API (Requests) testing patterns using Pytest. Features dynamic reporting, parallel execution, and fully containerized runs via Docker.</p>
+                            <a href="#" class="project-link">View Architecture <i class="ph ph-arrow-up-right"></i></a>
+                        </div>
+                        <div class="project-visual bg-gradient-1">
+                            <i class="ph ph-tree-structure"></i>
+                        </div>
+                    </div>
+
+                    <div class="project-card glass-panel appear-on-scroll" style="transition-delay: 0.2s;">
+                        <div class="project-content">
+                            <h3 class="project-title">Mock Data Generation Engine</h3>
+                            <p class="project-desc">A Python-based standalone CLI tool built to generate complex, synthetic datasets matching specific DB schemas for localized test environments. Integrated directly into setup and teardown fixtures.</p>
+                            <a href="#" class="project-link">View source <i class="ph ph-arrow-up-right"></i></a>
+                        </div>
+                        <div class="project-visual bg-gradient-2">
+                            <i class="ph ph-database"></i>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="contact-box glass-panel appear-on-scroll">
+                    <h2 class="section-title">Ready to Elevate Your <span class="gradient-text">Quality Standards?</span></h2>
+                    <p>I'm currently open to new opportunities to architect world-class automation solutions.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                        <a href="#" class="social-icon" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                        <a href="mailto:hello@example.com" class="social-icon" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 SDET Portfolio. Built with Python & Glassmorphism.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
